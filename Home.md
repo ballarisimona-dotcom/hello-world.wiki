@@ -1,2 +1,2 @@
 # Welcome to the hello-world wiki!
-# This is a test wiki page
+This is a test wiki page
